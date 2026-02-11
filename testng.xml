@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Tyre Life Cycle Suite" verbose="1" parallel="false">
+
+	<!-- ================= LISTENERS ================= -->
+	<listeners>
+		<!-- Extent Report + Screenshot on Failure -->
+		<listener class-name="Genric_utility.Listeners_utility" />
+
+		<!-- Retry Analyzer via Transformer -->
+		<listener class-name="Genric_utility.Transformer_utility" />
+	</listeners>
+
+	<!-- ================= TEST ================= -->
+	<test name="New Remould Creation Test">
+
+		<classes>
+			<class name="MS_tyreLifeCycle.MS_newRemould" />
+			<class name="MS_tyreLifeCycle.MS_chassisGRN"/>
+		</classes>
+
+	</test>
+
+</suite>

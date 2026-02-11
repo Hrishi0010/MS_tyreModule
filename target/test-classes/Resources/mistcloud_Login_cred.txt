@@ -1,0 +1,27 @@
+url https://devefleetusl.z29.web.core.windows.net/login
+browser chrome
+username challantest
+password admin@123
+Fleet eFleet
+
+//Retread field names
+retread_officeName Mumbai
+retread_vendor CEAT TYRE
+retread_vendorOffice PUNE
+challanNumber challan1221 
+retreadRemark test
+numberOfTyre 1
+tyreNumber TYRE1
+tyreBrand AZ670-Chaoyang
+productionMonth 09/2025
+tyreAmount 10000
+
+
+//chassis GRN
+vehicle_No MH12DG0110
+chassisOffice PUNE
+chassisVendor CEAT TYRE
+chassis_vendorOffice PUNE
+
+
+
